@@ -31,6 +31,7 @@ class ScreenRecorderViewModel: NSObject, ObservableObject, SCStreamOutput {
             let filter = SCContentFilter(desktopIndependentWindow: targetWindow)
             
             let config = SCStreamConfiguration()
+            config.showsCursor = false
             config.width = Int(targetWindow.frame.width)
             config.height = Int(targetWindow.frame.height)
             config.minimumFrameInterval = CMTime(value: 1, timescale: 30)
