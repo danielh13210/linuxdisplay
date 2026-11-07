@@ -72,7 +72,7 @@ class GlobalWindowMonitor {
 
 func getElementAttribute(element: AXUIElement, attr: String) -> AnyObject?{
     var attributeValue: AnyObject?
-    let result = AXUIElementCopyAttributeValue(
+    AXUIElementCopyAttributeValue(
         element,
         attr as CFString,
         &attributeValue

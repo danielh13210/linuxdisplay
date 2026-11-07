@@ -39,7 +39,7 @@ private func requestAccessibilityPermission() {
                     guard AXValueGetValue(rawSizeObject as! AXValue, .cgSize, &size) else { return }
                 }
                 
-                var recorder:ScreenRecorderViewModel = await ScreenRecorderViewModel(windowTitle: windowTitle)
+                let recorder:ScreenRecorderViewModel = await ScreenRecorderViewModel(windowTitle: windowTitle)
                 await recorder.startCapture()
                 guard let window=createX11Window(display: display, width: UInt32(size.width) as UInt32, height: UInt32(size.height) as UInt32, title: windowTitle) else { return }
                 let gc=getX11GraphicsContext(display: display, window: window)
