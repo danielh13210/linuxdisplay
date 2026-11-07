@@ -7,19 +7,27 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		5130BE3030959F84002318FE /* linuxdisplayApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5130BE2F30959F84002318FE /* linuxdisplayApp.swift */; };
+		5130BE3030959F84002318FE /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5130BE2F30959F84002318FE /* main.swift */; };
 		5130BE3230959F84002318FE /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5130BE3130959F84002318FE /* ContentView.swift */; };
 		5130BE3430959F86002318FE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5130BE3330959F86002318FE /* Assets.xcassets */; };
 		5130BE3730959F86002318FE /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5130BE3630959F86002318FE /* Preview Assets.xcassets */; };
+		5130BE403095B334002318FE /* RecordingMain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5130BE3F3095B334002318FE /* RecordingMain.swift */; };
+		5130BE423095C173002318FE /* WindowObserver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5130BE413095C173002318FE /* WindowObserver.swift */; };
+		51E10B063095D285007900B3 /* X11Helpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51E10B053095D285007900B3 /* X11Helpers.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		5130BE2C30959F84002318FE /* linuxdisplay.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = linuxdisplay.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		5130BE2F30959F84002318FE /* linuxdisplayApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = linuxdisplayApp.swift; sourceTree = "<group>"; };
+		5130BE2F30959F84002318FE /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
 		5130BE3130959F84002318FE /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		5130BE3330959F86002318FE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		5130BE3630959F86002318FE /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		5130BE3830959F86002318FE /* linuxdisplay.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = linuxdisplay.entitlements; sourceTree = "<group>"; };
+		5130BE3E3095B273002318FE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		5130BE3F3095B334002318FE /* RecordingMain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingMain.swift; sourceTree = "<group>"; };
+		5130BE413095C173002318FE /* WindowObserver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowObserver.swift; sourceTree = "<group>"; };
+		5130BE433095CAB5002318FE /* linuxdisplay-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "linuxdisplay-Bridging-Header.h"; sourceTree = "<group>"; };
+		51E10B053095D285007900B3 /* X11Helpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = X11Helpers.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -52,11 +60,16 @@
 		5130BE2E30959F84002318FE /* linuxdisplay */ = {
 			isa = PBXGroup;
 			children = (
-				5130BE2F30959F84002318FE /* linuxdisplayApp.swift */,
+				5130BE3E3095B273002318FE /* Info.plist */,
+				5130BE2F30959F84002318FE /* main.swift */,
+				51E10B053095D285007900B3 /* X11Helpers.swift */,
 				5130BE3130959F84002318FE /* ContentView.swift */,
 				5130BE3330959F86002318FE /* Assets.xcassets */,
 				5130BE3830959F86002318FE /* linuxdisplay.entitlements */,
 				5130BE3530959F86002318FE /* Preview Content */,
+				5130BE3F3095B334002318FE /* RecordingMain.swift */,
+				5130BE413095C173002318FE /* WindowObserver.swift */,
+				5130BE433095CAB5002318FE /* linuxdisplay-Bridging-Header.h */,
 			);
 			path = linuxdisplay;
 			sourceTree = "<group>";
@@ -101,6 +114,7 @@
 				TargetAttributes = {
 					5130BE2B30959F84002318FE = {
 						CreatedOnToolsVersion = 15.0.1;
+						LastSwiftMigration = 1500;
 					};
 				};
 			};
@@ -140,7 +154,10 @@
 			buildActionMask = 2147483647;
 			files = (
 				5130BE3230959F84002318FE /* ContentView.swift in Sources */,
-				5130BE3030959F84002318FE /* linuxdisplayApp.swift in Sources */,
+				51E10B063095D285007900B3 /* X11Helpers.swift in Sources */,
+				5130BE403095B334002318FE /* RecordingMain.swift in Sources */,
+				5130BE3030959F84002318FE /* main.swift in Sources */,
+				5130BE423095C173002318FE /* WindowObserver.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -270,22 +287,33 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_ENTITLEMENTS = linuxdisplay/linuxdisplay.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"linuxdisplay/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = "/opt/X11/include/**";
+				INFOPLIST_FILE = linuxdisplay/Info.plist;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
+				LIBRARY_SEARCH_PATHS = "/opt/X11/lib/**";
 				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-L/opt/X11/lib",
+					"-lX11",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.example.linuxdisplay;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "linuxdisplay/linuxdisplay-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
 			};
 			name = Debug;
@@ -295,22 +323,32 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_ENTITLEMENTS = linuxdisplay/linuxdisplay.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"linuxdisplay/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = "/opt/X11/include/**";
+				INFOPLIST_FILE = linuxdisplay/Info.plist;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
+				LIBRARY_SEARCH_PATHS = "/opt/X11/lib/**";
 				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-L/opt/X11/lib",
+					"-lX11",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.example.linuxdisplay;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "linuxdisplay/linuxdisplay-Bridging-Header.h";
 				SWIFT_VERSION = 5.0;
 			};
 			name = Release;
