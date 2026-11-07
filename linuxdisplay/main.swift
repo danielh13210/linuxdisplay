@@ -17,6 +17,16 @@ guard let display: OpaquePointer = XOpenDisplay(nil) else {
     exit(1)
 }
 
+private func requestAccessibilityPermission(trustedCallback: @escaping () -> Void) {
+    let permissionManager=AccessibilityPermissionManager()
+    var permissionSubscription: AnyCancellable? = nil
+    permissionSubscription=permissionManager.$isAccessibilityGranted.sink { isTrusted in
+        if isTrusted {
+            trustedCallback()
+            permissionSubscription?.cancel()
+        }
+    }
+}
 
 private func requestAccessibilityPermission() {
     // 1. Create the options dictionary telling macOS to actively show the prompt if access is denied
