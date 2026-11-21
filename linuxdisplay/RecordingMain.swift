@@ -16,33 +16,33 @@ class ScreenRecorderViewModel: NSObject, ObservableObject, SCStreamOutput {
     
     func startCapture() async {
         do {
-            
-            // 1. Fetch all open, shareable windows currently on screen
-            let content = try await SCShareableContent.excludingDesktopWindows(false, onScreenWindowsOnly: true)
-            
-            // 2. Find the specific window you want to capture
-            // Example: Finding the Safari window
-            guard let targetWindow = content.windows.first(where: { window in
-                return window.title == windowTitle
-            }) else {
-                print("❌ Target window not found.")
-                return
+            if(stream==nil) {
+                // 1. Fetch all open, shareable windows currently on screen
+                let content = try await SCShareableContent.excludingDesktopWindows(false, onScreenWindowsOnly: true)
+                
+                // 2. Find the specific window you want to capture
+                // Example: Finding the Safari window
+                guard let targetWindow = content.windows.first(where: { window in
+                    return window.title == windowTitle
+                }) else {
+                    print("❌ Target window not found.")
+                    return
+                }
+                let filter = SCContentFilter(desktopIndependentWindow: targetWindow)
+                
+                let config = SCStreamConfiguration()
+                config.showsCursor = false
+                config.width = Int(targetWindow.frame.width)
+                config.height = Int(targetWindow.frame.height)
+                config.minimumFrameInterval = CMTime(value: 1, timescale: 30)
+                config.queueDepth = 5
+                
+                stream = SCStream(filter: filter, configuration: config, delegate: nil)
+                
+                // The frames processing happens on this background queue, keeping UI smooth
+                let queue = DispatchQueue(label: "com.swiftui.capture.queue", qos: .userInteractive)
+                try stream?.addStreamOutput(self, type: .screen, sampleHandlerQueue: queue)
             }
-            let filter = SCContentFilter(desktopIndependentWindow: targetWindow)
-            
-            let config = SCStreamConfiguration()
-            config.showsCursor = false
-            config.width = Int(targetWindow.frame.width)
-            config.height = Int(targetWindow.frame.height)
-            config.minimumFrameInterval = CMTime(value: 1, timescale: 30)
-            config.queueDepth = 5
-            
-            stream = SCStream(filter: filter, configuration: config, delegate: nil)
-            
-            // The frames processing happens on this background queue, keeping UI smooth
-            let queue = DispatchQueue(label: "com.swiftui.capture.queue", qos: .userInteractive)
-            try stream?.addStreamOutput(self, type: .screen, sampleHandlerQueue: queue)
-            
             try await stream?.startCapture()
             
             

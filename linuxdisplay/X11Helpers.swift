@@ -145,18 +145,28 @@ func getX11GraphicsContext(display: OpaquePointer, window: Window) -> OpaquePoin
     return gc
 }
 
-func setCloseHandler(display: OpaquePointer, window: X11Window, cb: @escaping ()->Void) {
+func setupHandlers(display: OpaquePointer, window: X11Window, close: @escaping () async -> Void, visibilityChange: @escaping (Bool) async -> Void) {
     Task {
         let wmProtocols = XInternAtom(display, "WM_PROTOCOLS", False)
         var wmDeleteWindow = XInternAtom(display, "WM_DELETE_WINDOW", False)
         XSetWMProtocols(display, window, &wmDeleteWindow, 1);
+        var isMapped = false
+        func updateVisibility() async {
+            await visibilityChange(isMapped)
+        }
         for await event in startX11EventThread(display: display, window: window) {
             switch event.type {
             case ClientMessage:
                 if event.xclient.message_type == wmProtocols &&
                    Atom(event.xclient.data.l.0) == wmDeleteWindow {
-                    cb()
+                    await close()
                 }
+            case MapNotify:
+                isMapped = true
+                await updateVisibility()
+            case UnmapNotify:
+                isMapped = false
+                await updateVisibility()
             default:
                 break
             }

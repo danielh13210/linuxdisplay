@@ -47,7 +47,7 @@ requestAccessibilityPermission() {
                 await recorder.startCapture()
                 guard let X11window=createX11Window(display: display, width: UInt32(size.width) as UInt32, height: UInt32(size.height) as UInt32, title: windowTitle) else { return }
                 let gc=getX11GraphicsContext(display: display, window: X11window)
-                setCloseHandler(display: display, window: X11window) {
+                setupHandlers(display: display, window: X11window, close: {
                     // 1. Grab the window's close button sub-element
                     var closeButtonRef: CFTypeRef?
                     let copyResult = AXUIElementCopyAttributeValue(
@@ -66,7 +66,13 @@ requestAccessibilityPermission() {
                         closeButton,
                         kAXPressAction as CFString
                     )
-                }
+                },visibilityChange: { visible in
+                    if visible {
+                        await recorder.startCapture()
+                    } else {
+                        await recorder.stopCapture()
+                    }
+                })
                 windowManager.put(key: window,value: X11window)
                 while windowManager.has(key: window) {
                     if let frame = await recorder.currentFrame {
