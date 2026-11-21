@@ -189,4 +189,42 @@ func startX11EventThread(display: OpaquePointer, window: Window) -> AsyncStream<
     }
 }
 
+struct MotifWmHints {
+    var flags: UInt = 0
+    var functions: UInt = 0
+    var decorations: UInt = 0
+    var inputMode: Int = 0
+    var status: UInt = 0
+}
+
+func makeWindowUndecorated(display: OpaquePointer, window: Window) {
+    let property = XInternAtom(display, "_MOTIF_WM_HINTS", 0)
+    guard property != None else { return }
+
+    // MWM_HINTS_DECORATIONS = (1 << 1) = 2
+    var hints = MotifWmHints(
+        flags: 2,
+        functions: 0,
+        decorations: 0, // 0 = no border, no titlebar, no resize handles
+        inputMode: 0,
+        status: 0
+    )
+
+    withUnsafeBytes(of: &hints) { rawBuffer in
+        guard let ptr = rawBuffer.baseAddress?.assumingMemoryBound(to: UInt8.self) else { return }
+        // Format is 32-bit, and MotifWmHints consists of 5 `long` (64-bit on LP64) fields -> 5 elements
+        XChangeProperty(
+            display,
+            window,
+            property,
+            property,
+            32,
+            PropModeReplace,
+            ptr,
+            5
+        )
+    }
+}
+
+
 typealias X11Window=Window

@@ -73,6 +73,7 @@ requestAccessibilityPermission() {
                         await recorder.stopCapture()
                     }
                 })
+                makeWindowUndecorated(display: display, window: X11window)
                 windowManager.put(key: window,value: X11window)
                 while windowManager.has(key: window) {
                     if let frame = await recorder.currentFrame {
