@@ -46,8 +46,27 @@ requestAccessibilityPermission() {
                 let recorder:ScreenRecorderViewModel = await ScreenRecorderViewModel(windowTitle: windowTitle)
                 await recorder.startCapture()
                 guard let X11window=createX11Window(display: display, width: UInt32(size.width) as UInt32, height: UInt32(size.height) as UInt32, title: windowTitle) else { return }
-                
                 let gc=getX11GraphicsContext(display: display, window: X11window)
+                setCloseHandler(display: display, window: X11window) {
+                    // 1. Grab the window's close button sub-element
+                    var closeButtonRef: CFTypeRef?
+                    let copyResult = AXUIElementCopyAttributeValue(
+                        window,
+                        kAXCloseButtonAttribute as CFString,
+                        &closeButtonRef
+                    )
+
+                    guard copyResult == .success,
+                          let closeButton = closeButtonRef as! AXUIElement? else {
+                        return
+                    }
+
+                    // 2. Simulate clicking the close button
+                    AXUIElementPerformAction(
+                        closeButton,
+                        kAXPressAction as CFString
+                    )
+                }
                 windowManager.put(key: window,value: X11window)
                 while windowManager.has(key: window) {
                     if let frame = await recorder.currentFrame {

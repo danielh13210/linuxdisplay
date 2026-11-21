@@ -145,4 +145,38 @@ func getX11GraphicsContext(display: OpaquePointer, window: Window) -> OpaquePoin
     return gc
 }
 
+func setCloseHandler(display: OpaquePointer, window: X11Window, cb: @escaping ()->Void) {
+    Task {
+        let wmProtocols = XInternAtom(display, "WM_PROTOCOLS", False)
+        var wmDeleteWindow = XInternAtom(display, "WM_DELETE_WINDOW", False)
+        XSetWMProtocols(display, window, &wmDeleteWindow, 1);
+        for await event in startX11EventThread(display: display, window: window) {
+            switch event.type {
+            case ClientMessage:
+                if event.xclient.message_type == wmProtocols &&
+                   Atom(event.xclient.data.l.0) == wmDeleteWindow {
+                    cb()
+                }
+            default:
+                break
+            }
+        }
+    }
+}
+
+func startX11EventThread(display: OpaquePointer, window: Window) -> AsyncStream<XEvent> {
+    AsyncStream { continuation in
+        let thread = Thread {
+            var event = XEvent()
+            while !Thread.current.isCancelled {
+                XNextEvent(display, &event)
+                continuation.yield(event)
+            }
+            continuation.finish()
+        }
+        thread.name = "X11EventLoop"
+        thread.start()
+    }
+}
+
 typealias X11Window=Window
