@@ -9,8 +9,10 @@ import SwiftUI
 import Accessibility
 import CoreGraphics
 import Foundation
+import Combine
 
 var windowMonitor: GlobalWindowMonitor?
+var windowManager: WindowManager=WindowManager()
 var display: OpaquePointer
 guard let display: OpaquePointer = XOpenDisplay(nil) else {
     print("Failed to open X11 display")
@@ -28,46 +30,42 @@ private func requestAccessibilityPermission(trustedCallback: @escaping () -> Voi
     }
 }
 
-private func requestAccessibilityPermission() {
-    // 1. Create the options dictionary telling macOS to actively show the prompt if access is denied
-    let options = [kAXTrustedCheckOptionPrompt.takeUnretainedValue() as String: true] as CFDictionary
-    
-    // 2. Check status (this triggers the system dialog automatically if false)
-    let isTrusted = AXIsProcessTrustedWithOptions(options)
-    
-    if isTrusted {
-        print("✅ Access already granted. Initializing window monitor...")
-        windowMonitor = GlobalWindowMonitor() { window in
+requestAccessibilityPermission() {
+    print("✅ Access already granted. Initializing window monitor...")
+    windowMonitor = GlobalWindowMonitor(
+        openWindow: { window in
             Task {
                 var windowTitle=""
-                if let rawTitleObject = getElementAttribute(element: window, attr: kAXTitleAttribute) {
-                    windowTitle=(rawTitleObject as? String ?? "")
-                }
-
+                guard let rawTitleObject = getElementAttribute(element: window, attr: kAXTitleAttribute) else { return }
+                windowTitle=(rawTitleObject as? String ?? "")
+                
                 var size = CGSize.zero
-                if let rawSizeObject = getElementAttribute(element: window, attr: kAXSizeAttribute), CFGetTypeID(rawSizeObject) == AXValueGetTypeID() {
-                    guard AXValueGetValue(rawSizeObject as! AXValue, .cgSize, &size) else { return }
-                }
+                guard let rawSizeObject = getElementAttribute(element: window, attr: kAXSizeAttribute), CFGetTypeID(rawSizeObject) == AXValueGetTypeID() else { return }
+                guard AXValueGetValue(rawSizeObject as! AXValue, .cgSize, &size) else { return }
                 
                 let recorder:ScreenRecorderViewModel = await ScreenRecorderViewModel(windowTitle: windowTitle)
                 await recorder.startCapture()
-                guard let window=createX11Window(display: display, width: UInt32(size.width) as UInt32, height: UInt32(size.height) as UInt32, title: windowTitle) else { return }
-                let gc=getX11GraphicsContext(display: display, window: window)
-                while true {
+                guard let X11window=createX11Window(display: display, width: UInt32(size.width) as UInt32, height: UInt32(size.height) as UInt32, title: windowTitle) else { return }
+                
+                let gc=getX11GraphicsContext(display: display, window: X11window)
+                windowManager.put(key: window,value: X11window)
+                while windowManager.has(key: window) {
                     if let frame = await recorder.currentFrame {
-                        drawCGImageToX11(display: display, window: window, gc: gc, cgImage: frame)
+                        drawCGImageToX11(display: display, window: X11window, gc: gc, cgImage: frame)
                     }
+                    try? await Task.sleep(for: .milliseconds(16))
                 }
             }
-        } closeWindow: { windowTitle in
-            
+        },closeWindow: { window in
+            print("closing \(window)")
+            if windowManager.has(key: window) {
+                let X11window=windowManager.get(key: window)
+                XDestroyWindow(display, X11window)
+                XFlush(display)
+                windowManager.delete(key: window)
+            }
         }
-    } else {
-        print("⚠️ Access denied. macOS has displayed the system settings popup.")
-        print("The user must enable the app in System Settings and restart the app.")
-    }
+    )
 }
-
-requestAccessibilityPermission()
 
 RunLoop.main.run()

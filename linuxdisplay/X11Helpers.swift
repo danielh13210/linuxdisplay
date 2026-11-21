@@ -144,3 +144,5 @@ func getX11GraphicsContext(display: OpaquePointer, window: Window) -> OpaquePoin
     
     return gc
 }
+
+typealias X11Window=Window

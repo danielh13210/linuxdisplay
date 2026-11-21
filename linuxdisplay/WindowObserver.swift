@@ -3,6 +3,7 @@ import ApplicationServices
 
 class GlobalWindowMonitor {
     private var observers: [pid_t: AXObserver] = [:]
+    private var element_close_observers: [AXUIElement: AXObserver] = [:]
     private var openWindow: (AXUIElement)->Void
     private var closeWindow: (AXUIElement)->Void
     
@@ -41,7 +42,9 @@ class GlobalWindowMonitor {
         let createResult = AXObserverCreate(pid, { (observer, element, notification, refcon) in
             guard let pointer = refcon else { return }
             let monitorInstance = Unmanaged<GlobalWindowMonitor>.fromOpaque(pointer).takeUnretainedValue()
-            monitorInstance.handleWindowCreation(element: element)
+            var pid: pid_t = 0
+            AXUIElementGetPid(element, &pid)
+            monitorInstance.handleWindowCreation(element: element, pid: pid)
         } as @convention(c) (AXObserver, AXUIElement, CFString, UnsafeMutableRawPointer?) -> Void, &observer)
         
         guard createResult == .success, let obs = observer else {
@@ -65,8 +68,31 @@ class GlobalWindowMonitor {
     }
 
     
-    func handleWindowCreation(element: AXUIElement){
+    func handleWindowCreation(element: AXUIElement, pid: pid_t){
         openWindow(element)
+        let selfPointer = Unmanaged.passUnretained(self).toOpaque()
+        var observer: AXObserver?
+        let createResult = AXObserverCreate(pid, { (observer, element, notification, refcon) in
+            guard let pointer = refcon else { return }
+            let monitorInstance = Unmanaged<GlobalWindowMonitor>.fromOpaque(pointer).takeUnretainedValue()
+            monitorInstance.closeWindow(element)
+        } as @convention(c) (AXObserver, AXUIElement, CFString, UnsafeMutableRawPointer?) -> Void, &observer)
+        
+        guard createResult == .success, let obs = observer else {
+            let windowID=getWindowID(window: element)
+            print("❌ Failed to create AXObserver for closing of window ",windowID)
+            return
+        }
+        var role: CFTypeRef?
+        AXUIElementCopyAttributeValue(element, kAXRoleAttribute as CFString, &role)
+        print("Subscribing destroyed on element:", element, "role:", role ?? "nil")
+        let success=AXObserverAddNotification(obs, element, kAXUIElementDestroyedNotification as CFString, selfPointer)
+        guard success == .success else {
+            print("Failed to watch window close: error \(success.rawValue)")
+            return
+        }
+        element_close_observers[element] = obs
+        CFRunLoopAddSource(CFRunLoopGetCurrent(), AXObserverGetRunLoopSource(obs), .defaultMode)
     }
 }
 
