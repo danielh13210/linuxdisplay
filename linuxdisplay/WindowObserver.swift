@@ -79,8 +79,7 @@ class GlobalWindowMonitor {
         } as @convention(c) (AXObserver, AXUIElement, CFString, UnsafeMutableRawPointer?) -> Void, &observer)
         
         guard createResult == .success, let obs = observer else {
-            let windowID=getWindowID(window: element)
-            print("❌ Failed to create AXObserver for closing of window ",windowID)
+            print("❌ Failed to create AXObserver for closing of window ",element)
             return
         }
         var role: CFTypeRef?
