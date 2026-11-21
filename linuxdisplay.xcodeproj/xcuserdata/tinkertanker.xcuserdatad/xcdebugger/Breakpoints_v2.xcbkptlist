@@ -1,0 +1,757 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "C8B956EA-6A4D-484F-8276-1F6EDBDCC1A7"
+   type = "1"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "91EA86D3-2458-48A0-9C30-7102AF42C6FD"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "linuxdisplay/main.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "38"
+            endingLineNumber = "38"
+            landmarkName = "unknown"
+            landmarkType = "0">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "32CDF053-778A-4052-92F8-10D8857F33B3"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "linuxdisplay/main.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "40"
+            endingLineNumber = "40"
+            landmarkName = "unknown"
+            landmarkType = "0">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "35565008-67FB-4543-9035-DE64DFA40491"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "linuxdisplay/main.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "44"
+            endingLineNumber = "44"
+            landmarkName = "unknown"
+            landmarkType = "0">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "1B964B02-73E6-4480-AD0D-9505F1E1F9B0"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "linuxdisplay/main.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "46"
+            endingLineNumber = "46"
+            landmarkName = "unknown"
+            landmarkType = "0">
+            <Locations>
+               <Location
+                  uuid = "1B964B02-73E6-4480-AD0D-9505F1E1F9B0 - 20ae5ebda141f110"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(1) suspend resume partial function for closure #1 @Sendable () async -&gt; () in closure #1 (__C.AXUIElementRef) -&gt; () in closure #1 () -&gt; () in linuxdisplay"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "46"
+                  endingLineNumber = "46"
+                  offsetFromSymbolStart = "1814">
+               </Location>
+               <Location
+                  uuid = "1B964B02-73E6-4480-AD0D-9505F1E1F9B0 - c12377bc6ab55944"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(2) suspend resume partial function for closure #1 @Sendable () async -&gt; () in closure #1 (__C.AXUIElementRef) -&gt; () in closure #1 () -&gt; () in linuxdisplay"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "63"
+                  endingLineNumber = "63"
+                  offsetFromSymbolStart = "17">
+               </Location>
+               <Location
+                  uuid = "1B964B02-73E6-4480-AD0D-9505F1E1F9B0 - c12377bc6ab55717"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(2) suspend resume partial function for closure #1 @Sendable () async -&gt; () in closure #1 (__C.AXUIElementRef) -&gt; () in closure #1 () -&gt; () in linuxdisplay"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "46"
+                  endingLineNumber = "46"
+                  offsetFromSymbolStart = "31">
+               </Location>
+               <Location
+                  uuid = "1B964B02-73E6-4480-AD0D-9505F1E1F9B0 - 63540cba3798bb45"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(3) suspend resume partial function for closure #1 @Sendable () async -&gt; () in closure #1 (__C.AXUIElementRef) -&gt; () in closure #1 () -&gt; () in linuxdisplay"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "63"
+                  endingLineNumber = "63"
+                  offsetFromSymbolStart = "21">
+               </Location>
+               <Location
+                  uuid = "1B964B02-73E6-4480-AD0D-9505F1E1F9B0 - 63540cba3798b516"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(3) suspend resume partial function for closure #1 @Sendable () async -&gt; () in closure #1 (__C.AXUIElementRef) -&gt; () in closure #1 () -&gt; () in linuxdisplay"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "46"
+                  endingLineNumber = "46"
+                  offsetFromSymbolStart = "52">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "B5557583-EEEE-4862-9F22-65041B5BCA69"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "linuxdisplay/main.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "52"
+            endingLineNumber = "52"
+            landmarkName = "unknown"
+            landmarkType = "0">
+            <Locations>
+               <Location
+                  uuid = "B5557583-EEEE-4862-9F22-65041B5BCA69 - ae7bc2b68dff79fd"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(5) suspend resume partial function for closure #1 @Sendable () async -&gt; () in closure #1 (__C.AXUIElementRef) -&gt; () in closure #1 () -&gt; () in linuxdisplay"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "53"
+                  endingLineNumber = "53"
+                  offsetFromSymbolStart = "882">
+               </Location>
+               <Location
+                  uuid = "B5557583-EEEE-4862-9F22-65041B5BCA69 - 3407a6b0762cc1f1"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(9) suspend resume partial function for closure #1 @Sendable () async -&gt; () in closure #1 (__C.AXUIElementRef) -&gt; () in closure #1 () -&gt; () in linuxdisplay"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "53"
+                  endingLineNumber = "53"
+                  offsetFromSymbolStart = "356">
+               </Location>
+               <Location
+                  uuid = "B5557583-EEEE-4862-9F22-65041B5BCA69 - 89fe5715dac6fb3a"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(10) suspend resume partial function for closure #1 @Sendable () async -&gt; () in closure #1 (__C.AXUIElementRef) -&gt; () in closure #1 () -&gt; () in linuxdisplay"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "53"
+                  endingLineNumber = "53"
+                  offsetFromSymbolStart = "389">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "79E95B45-FAE0-40FF-AA74-AD3C960033E4"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "linuxdisplay/main.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "54"
+            endingLineNumber = "54"
+            landmarkName = "unknown"
+            landmarkType = "0">
+            <Locations>
+               <Location
+                  uuid = "79E95B45-FAE0-40FF-AA74-AD3C960033E4 - f7856d665b654c6c"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 @Sendable () async -&gt; () in closure #1 (__C.AXUIElementRef) -&gt; () in closure #1 () -&gt; () in linuxdisplay"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "55"
+                  endingLineNumber = "55"
+                  offsetFromSymbolStart = "35">
+               </Location>
+               <Location
+                  uuid = "79E95B45-FAE0-40FF-AA74-AD3C960033E4 - 20ae5ebda141f03b"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(1) suspend resume partial function for closure #1 @Sendable () async -&gt; () in closure #1 (__C.AXUIElementRef) -&gt; () in closure #1 () -&gt; () in linuxdisplay"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "55"
+                  endingLineNumber = "55"
+                  offsetFromSymbolStart = "20">
+               </Location>
+               <Location
+                  uuid = "79E95B45-FAE0-40FF-AA74-AD3C960033E4 - c12377bc6ab5563c"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(2) suspend resume partial function for closure #1 @Sendable () async -&gt; () in closure #1 (__C.AXUIElementRef) -&gt; () in closure #1 () -&gt; () in linuxdisplay"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "55"
+                  endingLineNumber = "55"
+                  offsetFromSymbolStart = "17">
+               </Location>
+               <Location
+                  uuid = "79E95B45-FAE0-40FF-AA74-AD3C960033E4 - 63540cba3798b43d"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(3) suspend resume partial function for closure #1 @Sendable () async -&gt; () in closure #1 (__C.AXUIElementRef) -&gt; () in closure #1 () -&gt; () in linuxdisplay"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "55"
+                  endingLineNumber = "55"
+                  offsetFromSymbolStart = "21">
+               </Location>
+               <Location
+                  uuid = "79E95B45-FAE0-40FF-AA74-AD3C960033E4 - f64d612709ffa533"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(4) await resume partial function for closure #1 @Sendable () async -&gt; () in closure #1 (__C.AXUIElementRef) -&gt; () in closure #1 () -&gt; () in linuxdisplay"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "55"
+                  endingLineNumber = "55"
+                  offsetFromSymbolStart = "17">
+               </Location>
+               <Location
+                  uuid = "79E95B45-FAE0-40FF-AA74-AD3C960033E4 - ae7bc2b68dff783f"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(5) suspend resume partial function for closure #1 @Sendable () async -&gt; () in closure #1 (__C.AXUIElementRef) -&gt; () in closure #1 () -&gt; () in linuxdisplay"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "55"
+                  endingLineNumber = "55"
+                  offsetFromSymbolStart = "20">
+               </Location>
+               <Location
+                  uuid = "79E95B45-FAE0-40FF-AA74-AD3C960033E4 - ae7bc2b68dff783f"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(5) suspend resume partial function for closure #1 @Sendable () async -&gt; () in closure #1 (__C.AXUIElementRef) -&gt; () in closure #1 () -&gt; () in linuxdisplay"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "55"
+                  endingLineNumber = "55"
+                  offsetFromSymbolStart = "1253">
+               </Location>
+               <Location
+                  uuid = "79E95B45-FAE0-40FF-AA74-AD3C960033E4 - 48ecdbb556e2de30"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(6) suspend resume partial function for closure #1 @Sendable () async -&gt; () in closure #1 (__C.AXUIElementRef) -&gt; () in closure #1 () -&gt; () in linuxdisplay"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "55"
+                  endingLineNumber = "55"
+                  offsetFromSymbolStart = "17">
+               </Location>
+               <Location
+                  uuid = "79E95B45-FAE0-40FF-AA74-AD3C960033E4 - 48ecdbb556e2de30"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(6) suspend resume partial function for closure #1 @Sendable () async -&gt; () in closure #1 (__C.AXUIElementRef) -&gt; () in closure #1 () -&gt; () in linuxdisplay"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "55"
+                  endingLineNumber = "55"
+                  offsetFromSymbolStart = "31">
+               </Location>
+               <Location
+                  uuid = "79E95B45-FAE0-40FF-AA74-AD3C960033E4 - e961f0b3e3d63c31"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(7) suspend resume partial function for closure #1 @Sendable () async -&gt; () in closure #1 (__C.AXUIElementRef) -&gt; () in closure #1 () -&gt; () in linuxdisplay"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "55"
+                  endingLineNumber = "55"
+                  offsetFromSymbolStart = "20">
+               </Location>
+               <Location
+                  uuid = "79E95B45-FAE0-40FF-AA74-AD3C960033E4 - e961f0b3e3d63c31"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(7) suspend resume partial function for closure #1 @Sendable () async -&gt; () in closure #1 (__C.AXUIElementRef) -&gt; () in closure #1 () -&gt; () in linuxdisplay"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "55"
+                  endingLineNumber = "55"
+                  offsetFromSymbolStart = "218">
+               </Location>
+               <Location
+                  uuid = "79E95B45-FAE0-40FF-AA74-AD3C960033E4 - d450f470ca2d2d37"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(8) await resume partial function for closure #1 @Sendable () async -&gt; () in closure #1 (__C.AXUIElementRef) -&gt; () in closure #1 () -&gt; () in linuxdisplay"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "55"
+                  endingLineNumber = "55"
+                  offsetFromSymbolStart = "17">
+               </Location>
+               <Location
+                  uuid = "79E95B45-FAE0-40FF-AA74-AD3C960033E4 - 3407a6b0762cc033"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(9) suspend resume partial function for closure #1 @Sendable () async -&gt; () in closure #1 (__C.AXUIElementRef) -&gt; () in closure #1 () -&gt; () in linuxdisplay"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "55"
+                  endingLineNumber = "55"
+                  offsetFromSymbolStart = "20">
+               </Location>
+               <Location
+                  uuid = "79E95B45-FAE0-40FF-AA74-AD3C960033E4 - 3407a6b0762cc033"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(9) suspend resume partial function for closure #1 @Sendable () async -&gt; () in closure #1 (__C.AXUIElementRef) -&gt; () in closure #1 () -&gt; () in linuxdisplay"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "55"
+                  endingLineNumber = "55"
+                  offsetFromSymbolStart = "500">
+               </Location>
+               <Location
+                  uuid = "79E95B45-FAE0-40FF-AA74-AD3C960033E4 - 89fe5715dac6faf8"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(10) suspend resume partial function for closure #1 @Sendable () async -&gt; () in closure #1 (__C.AXUIElementRef) -&gt; () in closure #1 () -&gt; () in linuxdisplay"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "55"
+                  endingLineNumber = "55"
+                  offsetFromSymbolStart = "27">
+               </Location>
+               <Location
+                  uuid = "79E95B45-FAE0-40FF-AA74-AD3C960033E4 - 89fe5715dac6faf8"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(10) suspend resume partial function for closure #1 @Sendable () async -&gt; () in closure #1 (__C.AXUIElementRef) -&gt; () in closure #1 () -&gt; () in linuxdisplay"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "55"
+                  endingLineNumber = "55"
+                  offsetFromSymbolStart = "533">
+               </Location>
+               <Location
+                  uuid = "79E95B45-FAE0-40FF-AA74-AD3C960033E4 - e961f0b3e3d63c31"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(7) suspend resume partial function for closure #1 @Sendable () async -&gt; () in closure #1 (__C.AXUIElementRef) -&gt; () in closure #1 () -&gt; () in linuxdisplay"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "55"
+                  endingLineNumber = "55"
+                  offsetFromSymbolStart = "364">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "F4818E59-E782-4BD0-9CD9-730EB3A841F0"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "linuxdisplay/WindowObserver.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "75"
+            endingLineNumber = "75"
+            landmarkName = "handleWindowCreation(element:pid:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "F4818E59-E782-4BD0-9CD9-730EB3A841F0 - 70cea0fc2f4edc65"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "linuxdisplay.GlobalWindowMonitor.handleWindowCreation(element: __C.AXUIElementRef, pid: Swift.Int32) -&gt; ()"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/WindowObserver.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "74"
+                  endingLineNumber = "74"
+                  offsetFromSymbolStart = "464">
+               </Location>
+               <Location
+                  uuid = "F4818E59-E782-4BD0-9CD9-730EB3A841F0 - a9baa94e47c2a551"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (__C.AXObserverRef, __C.AXUIElementRef, __C.CFStringRef, Swift.Optional&lt;Swift.UnsafeMutableRawPointer&gt;) -&gt; () in linuxdisplay.GlobalWindowMonitor.handleWindowCreation(element: __C.AXUIElementRef, pid: Swift.Int32) -&gt; ()"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/WindowObserver.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "75"
+                  endingLineNumber = "75"
+                  offsetFromSymbolStart = "157">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "0DBE4408-8722-4582-8C39-60DA8AF5CEB4"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "linuxdisplay/WindowObserver.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "89"
+            endingLineNumber = "89"
+            landmarkName = "handleWindowCreation(element:pid:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "0DBE4408-8722-4582-8C39-60DA8AF5CEB4 - 70cea0fc2f4ede76"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "linuxdisplay.GlobalWindowMonitor.handleWindowCreation(element: __C.AXUIElementRef, pid: Swift.Int32) -&gt; ()"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/WindowObserver.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "89"
+                  endingLineNumber = "89"
+                  offsetFromSymbolStart = "1464">
+               </Location>
+               <Location
+                  uuid = "0DBE4408-8722-4582-8C39-60DA8AF5CEB4 - 70cea0fc2f4ede76"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "linuxdisplay.GlobalWindowMonitor.handleWindowCreation(element: __C.AXUIElementRef, pid: Swift.Int32) -&gt; ()"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/WindowObserver.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "89"
+                  endingLineNumber = "89"
+                  offsetFromSymbolStart = "1337">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "7F7E6858-63EA-4471-BAB7-D623269BBEAA"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "linuxdisplay/WindowObserver.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "76"
+            endingLineNumber = "76"
+            landmarkName = "handleWindowCreation(element:pid:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "7F7E6858-63EA-4471-BAB7-D623269BBEAA - a9baa94e47c2a536"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (__C.AXObserverRef, __C.AXUIElementRef, __C.CFStringRef, Swift.Optional&lt;Swift.UnsafeMutableRawPointer&gt;) -&gt; () in linuxdisplay.GlobalWindowMonitor.handleWindowCreation(element: __C.AXUIElementRef, pid: Swift.Int32) -&gt; ()"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/WindowObserver.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "76"
+                  endingLineNumber = "76"
+                  offsetFromSymbolStart = "193">
+               </Location>
+               <Location
+                  uuid = "7F7E6858-63EA-4471-BAB7-D623269BBEAA - a9baa94e47c2a536"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (__C.AXObserverRef, __C.AXUIElementRef, __C.CFStringRef, Swift.Optional&lt;Swift.UnsafeMutableRawPointer&gt;) -&gt; () in linuxdisplay.GlobalWindowMonitor.handleWindowCreation(element: __C.AXUIElementRef, pid: Swift.Int32) -&gt; ()"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/WindowObserver.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "76"
+                  endingLineNumber = "76"
+                  offsetFromSymbolStart = "157">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "E4F5E663-FA93-4F34-B850-B4BFEEAA3F75"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "linuxdisplay/main.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "62"
+            endingLineNumber = "62"
+            landmarkName = "unknown"
+            landmarkType = "0">
+            <Locations>
+               <Location
+                  uuid = "E4F5E663-FA93-4F34-B850-B4BFEEAA3F75 - 3fd0b2670da03b9"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #2 (__C.AXUIElementRef) -&gt; () in closure #1 () -&gt; () in linuxdisplay"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "62"
+                  endingLineNumber = "62"
+                  offsetFromSymbolStart = "594">
+               </Location>
+               <Location
+                  uuid = "E4F5E663-FA93-4F34-B850-B4BFEEAA3F75 - 3fd0b2670da03b9"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #2 (__C.AXUIElementRef) -&gt; () in closure #1 () -&gt; () in linuxdisplay"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "62"
+                  endingLineNumber = "62"
+                  offsetFromSymbolStart = "697">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "5D3405F5-A59E-4C20-BADA-95ACC837907C"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "linuxdisplay/main.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "50"
+            endingLineNumber = "50"
+            landmarkName = "unknown"
+            landmarkType = "0">
+            <Locations>
+               <Location
+                  uuid = "5D3405F5-A59E-4C20-BADA-95ACC837907C - ae7bc2b68dff7990"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(5) suspend resume partial function for closure #1 @Sendable () async -&gt; () in closure #1 (__C.AXUIElementRef) -&gt; () in closure #1 () -&gt; () in linuxdisplay"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "50"
+                  endingLineNumber = "50"
+                  offsetFromSymbolStart = "827">
+               </Location>
+               <Location
+                  uuid = "5D3405F5-A59E-4C20-BADA-95ACC837907C - ae7bc2b68dff7990"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(5) suspend resume partial function for closure #1 @Sendable () async -&gt; () in closure #1 (__C.AXUIElementRef) -&gt; () in closure #1 () -&gt; () in linuxdisplay"
+                  moduleName = "linuxdisplay"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tinkertanker/Desktop/linuxdisplay/linuxdisplay/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "50"
+                  endingLineNumber = "50"
+                  offsetFromSymbolStart = "708">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "107C3BCE-5297-4A35-8422-C7659E751DEB"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "linuxdisplay/main.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "51"
+            endingLineNumber = "51"
+            landmarkName = "unknown"
+            landmarkType = "0">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "164DC101-9CD5-4BB7-9291-8FA269E9B05B"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "linuxdisplay/main.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "63"
+            endingLineNumber = "63"
+            landmarkName = "unknown"
+            landmarkType = "0">
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>

@@ -14,6 +14,8 @@
 		5130BE403095B334002318FE /* RecordingMain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5130BE3F3095B334002318FE /* RecordingMain.swift */; };
 		5130BE423095C173002318FE /* WindowObserver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5130BE413095C173002318FE /* WindowObserver.swift */; };
 		51E10B063095D285007900B3 /* X11Helpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51E10B053095D285007900B3 /* X11Helpers.swift */; };
+		51E10B08309ECC1C007900B3 /* AccessibilityPermissionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51E10B07309ECC1C007900B3 /* AccessibilityPermissionManager.swift */; };
+		51E10B0A309EEC91007900B3 /* WindowManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51E10B09309EEC91007900B3 /* WindowManager.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -28,6 +30,8 @@
 		5130BE413095C173002318FE /* WindowObserver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowObserver.swift; sourceTree = "<group>"; };
 		5130BE433095CAB5002318FE /* linuxdisplay-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "linuxdisplay-Bridging-Header.h"; sourceTree = "<group>"; };
 		51E10B053095D285007900B3 /* X11Helpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = X11Helpers.swift; sourceTree = "<group>"; };
+		51E10B07309ECC1C007900B3 /* AccessibilityPermissionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessibilityPermissionManager.swift; sourceTree = "<group>"; };
+		51E10B09309EEC91007900B3 /* WindowManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowManager.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -70,6 +74,8 @@
 				5130BE3F3095B334002318FE /* RecordingMain.swift */,
 				5130BE413095C173002318FE /* WindowObserver.swift */,
 				5130BE433095CAB5002318FE /* linuxdisplay-Bridging-Header.h */,
+				51E10B07309ECC1C007900B3 /* AccessibilityPermissionManager.swift */,
+				51E10B09309EEC91007900B3 /* WindowManager.swift */,
 			);
 			path = linuxdisplay;
 			sourceTree = "<group>";
@@ -155,9 +161,11 @@
 			files = (
 				5130BE3230959F84002318FE /* ContentView.swift in Sources */,
 				51E10B063095D285007900B3 /* X11Helpers.swift in Sources */,
+				51E10B0A309EEC91007900B3 /* WindowManager.swift in Sources */,
 				5130BE403095B334002318FE /* RecordingMain.swift in Sources */,
 				5130BE3030959F84002318FE /* main.swift in Sources */,
 				5130BE423095C173002318FE /* WindowObserver.swift in Sources */,
+				51E10B08309ECC1C007900B3 /* AccessibilityPermissionManager.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
