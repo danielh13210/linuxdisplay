@@ -72,6 +72,14 @@ requestAccessibilityPermission() {
                     } else {
                         await recorder.stopCapture()
                     }
+                },focusChanged: { X11window, focused in
+                    print(focused)
+                    if focused {
+                        guard let window = windowManager.getX11Window(key: X11window) else { return }
+                        focusWindow(window)
+                    } else {
+                        unfocusByActivatingDesktop()
+                    }
                 })
                 makeWindowUndecorated(display: display, window: X11window)
                 windowManager.put(key: window,value: X11window)

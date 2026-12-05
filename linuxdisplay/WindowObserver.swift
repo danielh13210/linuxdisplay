@@ -95,6 +95,48 @@ class GlobalWindowMonitor {
     }
 }
 
+@discardableResult
+func focusWindow(_ window: AXUIElement) -> Bool {
+    // 1. Get the PID of the application owning this window
+    var pid: pid_t = 0
+    guard AXUIElementGetPid(window, &pid) == .success,
+          let app = NSRunningApplication(processIdentifier: pid) else {
+        return false
+    }
+
+    // 2. If the window is minimized to the Dock, unminimize it first
+    var minimizedRef: CFTypeRef?
+    if AXUIElementCopyAttributeValue(window, kAXMinimizedAttribute as CFString, &minimizedRef) == .success,
+       let isMinimized = minimizedRef as? Bool, isMinimized {
+        AXUIElementSetAttributeValue(window, kAXMinimizedAttribute as CFString, kCFBooleanFalse)
+    }
+
+    // 3. Mark the window as main/focused within its application
+    AXUIElementSetAttributeValue(window, kAXMainAttribute as CFString, kCFBooleanTrue)
+    AXUIElementSetAttributeValue(window, kAXFocusedAttribute as CFString, kCFBooleanTrue)
+
+    // 4. Raise the specific window to the top of the app's window stack
+    let raiseResult = AXUIElementPerformAction(window, kAXRaiseAction as CFString)
+
+    // 5. Bring the owning application itself to the foreground
+    // (In macOS 14+, activate() brings the app frontmost without options)
+    let config=NSWorkspace.OpenConfiguration()
+    config.activates=true
+    config.createsNewApplicationInstance=false
+    guard let bundleURL=app.bundleURL else { return false }
+    NSWorkspace.shared.openApplication(at: bundleURL, configuration: config)
+
+    return raiseResult == .success
+}
+
+func unfocusByActivatingDesktop() -> Bool {
+    // due to macOS restrictions, this is not currently possible.
+    // Return failure as it always fails
+    return false
+}
+
+
+
 func getElementAttribute(element: AXUIElement, attr: String) -> AnyObject?{
     var attributeValue: AnyObject?
     AXUIElementCopyAttributeValue(

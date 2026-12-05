@@ -145,8 +145,10 @@ func getX11GraphicsContext(display: OpaquePointer, window: Window) -> OpaquePoin
     return gc
 }
 
-func setupHandlers(display: OpaquePointer, window: X11Window, close: @escaping () async -> Void, visibilityChange: @escaping (Bool) async -> Void) {
+func setupHandlers(display: OpaquePointer, window: X11Window, close: @escaping () async -> Void, visibilityChange: @escaping (Bool) async -> Void, focusChanged: @escaping (X11Window, Bool) async -> Void) {
     Task {
+        let mask = FocusChangeMask | StructureNotifyMask
+        XSelectInput(display, window, mask)
         let wmProtocols = XInternAtom(display, "WM_PROTOCOLS", False)
         var wmDeleteWindow = XInternAtom(display, "WM_DELETE_WINDOW", False)
         XSetWMProtocols(display, window, &wmDeleteWindow, 1);
@@ -167,6 +169,10 @@ func setupHandlers(display: OpaquePointer, window: X11Window, close: @escaping (
             case UnmapNotify:
                 isMapped = false
                 await updateVisibility()
+            case FocusIn:
+                await focusChanged(event.xany.window,true)
+            case FocusOut:
+                await focusChanged(event.xany.window,false)
             default:
                 break
             }
