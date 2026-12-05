@@ -129,6 +129,28 @@ func focusWindow(_ window: AXUIElement) -> Bool {
     return raiseResult == .success
 }
 
+func getElementPosition(_ element: AXUIElement) -> CGPoint? {
+    var rawPos: CFTypeRef?
+    let result = AXUIElementCopyAttributeValue(
+        element,
+        kAXPositionAttribute as CFString,
+        &rawPos
+    )
+    
+    guard result == .success,
+          let valueRef = rawPos,
+          CFGetTypeID(valueRef) == AXValueGetTypeID() else {
+        return nil
+    }
+    
+    var point = CGPoint.zero
+    guard AXValueGetValue(valueRef as! AXValue, .cgPoint, &point) else {
+        return nil
+    }
+    
+    return point
+}
+
 func unfocusByActivatingDesktop() -> Bool {
     // due to macOS restrictions, this is not currently possible.
     // Return failure as it always fails
@@ -146,3 +168,36 @@ func getElementAttribute(element: AXUIElement, attr: String) -> AnyObject?{
     )
     return attributeValue
 }
+
+@discardableResult
+func moveWindow(_ window: AXUIElement, to point: CGPoint) -> Bool {
+    var mutablePoint = point
+    guard let positionValue = AXValueCreate(.cgPoint, &mutablePoint) else {
+        return false
+    }
+    
+    let result = AXUIElementSetAttributeValue(
+        window,
+        kAXPositionAttribute as CFString,
+        positionValue
+    )
+    
+    return result == .success
+}
+
+@discardableResult
+func resizeWindow(_ window: AXUIElement, to size: CGSize) -> Bool {
+    var mutableSize = size
+    guard let sizeValue = AXValueCreate(.cgSize, &mutableSize) else {
+        return false
+    }
+    
+    let result = AXUIElementSetAttributeValue(
+        window,
+        kAXSizeAttribute as CFString,
+        sizeValue
+    )
+    
+    return result == .success
+}
+

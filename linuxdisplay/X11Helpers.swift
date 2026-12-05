@@ -145,7 +145,7 @@ func getX11GraphicsContext(display: OpaquePointer, window: Window) -> OpaquePoin
     return gc
 }
 
-func setupHandlers(display: OpaquePointer, window: X11Window, close: @escaping () async -> Void, visibilityChange: @escaping (Bool) async -> Void, focusChanged: @escaping (X11Window, Bool) async -> Void) {
+func setupHandlers(display: OpaquePointer, window: X11Window, close: @escaping () async -> Void, visibilityChange: @escaping (Bool) async -> Void, focusChanged: @escaping (X11Window, Bool) async -> Void, windowMoved: @escaping (X11Window, Int32, Int32, Int32, Int32) async -> Void) {
     Task {
         let mask = FocusChangeMask | StructureNotifyMask
         XSelectInput(display, window, mask)
@@ -173,6 +173,18 @@ func setupHandlers(display: OpaquePointer, window: X11Window, close: @escaping (
                 await focusChanged(event.xany.window,true)
             case FocusOut:
                 await focusChanged(event.xany.window,false)
+            case ConfigureNotify:
+                let cfg = event.xconfigure
+                let targetWindow = cfg.window
+                
+                // New top-left position and size
+                let newX = cfg.x
+                let newY = cfg.y
+                let newWidth = cfg.width
+                let newHeight = cfg.height
+                
+                // Forward to your per-window handler (e.g., to update the macOS AXUIElement)
+                await windowMoved(event.xany.window, newX, newY, newWidth, newHeight)
             default:
                 break
             }
@@ -232,5 +244,9 @@ func makeWindowUndecorated(display: OpaquePointer, window: Window) {
     }
 }
 
+func moveX11Window(display: OpaquePointer, window: Window, x: Int32, y: Int32) {
+    XMoveWindow(display, window, x, y)
+    XFlush(display)
+}
 
 typealias X11Window=Window

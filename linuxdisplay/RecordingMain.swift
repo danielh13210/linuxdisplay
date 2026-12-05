@@ -72,4 +72,19 @@ class ScreenRecorderViewModel: NSObject, ObservableObject, SCStreamOutput {
                     }
                 }
     }
+    
+    func updateSize(newWidth: Int, newHeight: Int) async {
+        let config = SCStreamConfiguration()
+        config.showsCursor = false
+        config.width = Int(newWidth)
+        config.height = Int(newHeight)
+        config.minimumFrameInterval = CMTime(value: 1, timescale: 30)
+        config.queueDepth = 5
+        guard let stream=stream else { return }
+        do {
+            try await stream.updateConfiguration(config)
+        } catch {
+            return
+        }
+    }
 }
